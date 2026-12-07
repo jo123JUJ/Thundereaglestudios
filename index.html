@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunder Eagle Games</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0b0e16;
+    color: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111624;
+    border-bottom: 1px solid #252c40;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #5987ff;
+}
+
+nav a {
+    color: #c5cbda;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #79a0ff;
+}
+
+.hero {
+    padding: 85px 20px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #1d3260 0%, #111a30 45%, #0b0e16 100%);
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #7098ff;
+}
+
+.hero p {
+    color: #b7c0d3;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 8px;
+    background: #4778ee;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero a:hover {
+    background: #6490ff;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #929cb1;
+    margin-bottom: 30px;
+}
+
+.empty {
+    padding: 65px 20px;
+    text-align: center;
+    background: #121827;
+    border: 1px dashed #35415c;
+    border-radius: 14px;
+}
+
+.empty .symbol {
+    font-size: 42px;
+    margin-bottom: 17px;
+}
+
+.empty h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.empty p {
+    color: #aab3c5;
+    line-height: 1.6;
+}
+
+.info {
+    margin-top: 65px;
+    padding: 30px;
+    background: #121827;
+    border: 1px solid #27334c;
+    border-radius: 14px;
+}
+
+.info h2 {
+    margin-bottom: 15px;
+}
+
+.info p {
+    color: #aab3c5;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #7e899e;
+    border-top: 1px solid #252c40;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 0 18px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">THUNDER EAGLE <span>GAMES</span></div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>PLAY SOMETHING <span>AMAZING.</span></h1>
+
+    <p>
+        Discover games, explore new worlds and play directly
+        from your browser.
+        <br>
+        Welcome to Thunder Eagle Games.
+    </p>
+
+    <a href="#games">EXPLORE GAMES</a>
+</section>
+
+<main>
+
+    <section id="games">
+        <h2 class="section-title">Game Library</h2>
+
+        <p class="subtitle">
+            Browse all available games in our collection.
+        </p>
+
+        <div class="empty">
+            <div class="symbol">🎮</div>
+
+            <h3>Your game collection starts here</h3>
+
+            <p>
+                No games have been uploaded yet.
+                <br>
+                New games will appear here soon!
+            </p>
+        </div>
+    </section>
+
+    <section class="info" id="about">
+        <h2>About Thunder Eagle Games</h2>
+
+        <p>
+            Thunder Eagle Games is an independent game platform
+            where you can discover and play browser games.
+            All games will be collected in one place.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Thunder Eagle Games. All rights reserved.
+</footer>
+
+</body>
+</html>
